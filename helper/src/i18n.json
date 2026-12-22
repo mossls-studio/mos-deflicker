@@ -1,0 +1,50 @@
+{
+  "category": {
+    "zh": "MOS 修复",
+    "en": "MOS Repair"
+  },
+  "name": {
+    "zh": "mos_去闪烁",
+    "en": "mos_deflicker"
+  },
+  "description": {
+    "zh": "时域去闪烁修复插件：通过相邻帧回调（API 2 input_at）提供全局曝光稳定与局部运动自适应两种模式，配备时间窗口、去闪烁强度、运动阈值、高光保护与差异/运动遮罩预览。",
+    "en": "Temporal deflicker effect using API 2 input_at neighbor callbacks: offers Global Exposure Stabilize and Local Motion-Adaptive modes with configurable window size, strength, motion threshold, highlight protection, and diff/motion-mask previews."
+  },
+  "groups": {
+    "核心参数": { "zh": "核心参数", "en": "Core" },
+    "自适应与保护": { "zh": "自适应与保护", "en": "Adaptive & Protect" },
+    "输出": { "zh": "输出", "en": "Output" }
+  },
+  "params": {
+    "mode": {
+      "name": { "zh": "去闪烁模式", "en": "Deflicker Mode" },
+      "options": {
+        "zh": ["全局曝光稳定", "局部运动自适应"],
+        "en": ["Global Exposure Stabilize", "Local Motion-Adaptive"]
+      }
+    },
+    "window_frames": {
+      "name": { "zh": "时间窗口（每侧帧数）", "en": "Window Frames (Each Side)" }
+    },
+    "strength": {
+      "name": { "zh": "去闪烁强度 %", "en": "Strength %" }
+    },
+    "motion_threshold": {
+      "name": { "zh": "运动阈值 %", "en": "Motion Threshold %" }
+    },
+    "highlight_protect": {
+      "name": { "zh": "高光保护 %", "en": "Highlight Protect %" }
+    },
+    "output_mode": {
+      "name": { "zh": "输出模式", "en": "Output Mode" },
+      "options": {
+        "zh": ["去闪烁结果", "差异放大 ×8", "运动遮罩"],
+        "en": ["Result", "Amplified Diff ×8", "Motion Mask"]
+      }
+    },
+    "mix": {
+      "name": { "zh": "总体混合 %", "en": "Mix %" }
+    }
+  }
+}

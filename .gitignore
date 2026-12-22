@@ -13,6 +13,8 @@ models/*
 *.log
 *.tmp
 *.pam
+__pycache__/
+*.pyc
 .env
 *.pem
 *.key
